@@ -7,7 +7,7 @@ List of files:
 * `./source_code/animate.py` = script to create animation
 * `./output/output.mp4` = example of the output
 
-<img src="./output/output.png"
+<img src="./snapshot.png"
      alt="Snapshot of a surfactant-covered droplet under shear"
      width="400">
 
