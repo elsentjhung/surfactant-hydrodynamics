@@ -1,4 +1,4 @@
-## Numerical Implemantation of Surfactant Hydrodynamics with Orientational Degree-of-freedom
+## Surfactant Hydrodynamics with Orientational Degree-of-freedom
 
 This contains the source code used in the numerical simulation of surfactant hydrodynamics, as described in this paper [Hardy, Daddi-Moussa-Ider, Tjhung, arXiv (2026)].
 
